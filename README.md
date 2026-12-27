@@ -1,6 +1,6 @@
 # MapSA | الأطلس الجغرافي السعودي
 
-[**افتح الخريطة التفاعلية**](https://mapsa-atlas.wry-jay-0827.chatgpt.site/)
+[**افتح الخريطة التفاعلية على GitHub Pages**](https://yahia-jammah.github.io/MapSA-Atlas/) · [فتح مباشر](https://mapsa-atlas.wry-jay-0827.chatgpt.site/)
 
 استكشف مناطق المملكة ومحافظاتها ومدنها وقراها وطرقها. اعرض بيانات السكان والتضاريس والطقس، وقارن المواقع وقِس المسافات والمساحات وصدّر نتائجك. يدعم الأطلس العربية والإنجليزية ويعمل دون تسجيل.
 
@@ -10,4 +10,4 @@
 
 ## MapSA · Interactive Atlas of Saudi Arabia
 
-[Open the atlas](https://mapsa-atlas.wry-jay-0827.chatgpt.site/) to explore geography, weather and population, compare locations and export maps. No account is required. This repository contains the viewer page only.
+[Open the atlas on GitHub Pages](https://yahia-jammah.github.io/MapSA-Atlas/) to explore geography, weather and population, compare locations and export maps. No account is required. This repository contains the viewer page only.
